@@ -29,3 +29,8 @@ node_modules/
 dist/
 .vercel/
 .superpowers/
+
+# variáveis de ambiente (nunca no git)
+.env*
+!.env.example
+.vercel
